@@ -36,3 +36,25 @@
     transform: rotate(360deg);
   }
 }
+button {
+  margin-left: 10px;
+  background-color: #bebebe;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #ff1a1a;
+}
+button:focus {
+  outline: none;
+  box-shadow: 0 0 5px #808080;
+}
+ul,li {
+  list-style: none;
+  padding: 5px;
+
+}
+
